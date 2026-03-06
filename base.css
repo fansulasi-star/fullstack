@@ -1,0 +1,85 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+margin-bottom:30px;
+}
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background-image:url("../assets/images/bg.jpg");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+
+background:radial-gradient(
+circle at var(--x) var(--y),
+rgba(56,189,248,0.15),
+transparent 40%
+);
+}
+.typing{
+color:#38bdf8;
+border-right:2px solid #38bdf8;
+padding-right:5px;
+}
+
+.hero h1{
+font-size:48px;
+font-weight:bold;
+
+background: linear-gradient(
+90deg,
+#38bdf8,
+#6366f1,
+#ec4899,
+#38bdf8
+);
+
+background-size:300%;
+-webkit-background-clip:text;
+background-clip:text;
+-webkit-text-fill-color:transparent;
+
+animation: gradientMove 6s linear infinite;
+}
+
+@keyframes gradientMove{
+0%{
+background-position:0%;
+}
+100%{
+background-position:300%;
+}
+}
